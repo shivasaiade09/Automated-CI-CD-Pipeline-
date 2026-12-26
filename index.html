@@ -1,116 +1,666 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ade Shiva Sai DevOps Project</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body { font-family: "Segoe UI", Arial, sans-serif; background: #0b1120; color: #e2e8f0; line-height: 1.7; }
-        a { color: inherit; text-decoration: none; }
 
-        nav { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 16px 8%; background: #0f172a; border-bottom: 1px solid #1e293b; }
-        nav strong { color: #38bdf8; font-size: 1.2rem; }
-        nav a { margin-left: 18px; }
-        nav a:hover { color: #38bdf8; }
+    <title>Shiva Sai Ade | DevOps & Cloud Engineer</title>
 
-        header { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 40px 20px; background: radial-gradient(circle at top, #1e3a8a 0%, #0b1120 65%); }
-        h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); background: linear-gradient(90deg, #38bdf8, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        header h2 { font-weight: 400; }
-        header p { color: #94a3b8; margin-bottom: 28px; }
-        .btn { display: inline-block; margin: 6px; padding: 12px 28px; border-radius: 30px; border: 2px solid #38bdf8; font-weight: 600; transition: 0.3s; }
-        .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3); }
-        .fill { background: #38bdf8; color: #0b1120; }
+    <!-- Font Awesome Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
 
-        section { padding: 80px 8%; max-width: 1200px; margin: auto; }
-        section h3 { font-size: 2rem; text-align: center; margin-bottom: 40px; color: #38bdf8; }
-        .center { text-align: center; max-width: 700px; margin: auto; }
-
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
-        .card { background: #111c33; border: 1px solid #1e293b; border-radius: 16px; padding: 28px; transition: 0.3s; }
-        .card:hover { transform: translateY(-8px); border-color: #38bdf8; }
-        .card .icon { font-size: 2.2rem; }
-        .card h4 { font-size: 1.2rem; margin: 8px 0; }
-        .card p { color: #94a3b8; }
-
-        .step { border-top: 4px solid #a78bfa; text-align: center; }
-
-        footer { text-align: center; padding: 30px; border-top: 1px solid #1e293b; color: #64748b; }
-    </style>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
-    <nav>
-        <strong>Shiva Sai Ade</strong>
-        <div>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#project">Project</a>
-            <a href="#pipeline">Pipeline</a>
-        </div>
-    </nav>
+    <!-- ================= NAVBAR ================= -->
 
-    <header>
-        <h1>Shiva Sai Ade</h1>
-        <h2>DevOps &amp; Cloud Enthusiast</h2>
-        <p>B.Tech Computer Science Engineering Student</p>
-        <div>
-            <a class="btn fill" href="#project">View My Project</a>
-            <a class="btn" href="#skills">My Skills</a>
+    <header class="navbar">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <span>&lt;</span> Shiva<span>/&gt;</span>
+            </a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#project">Project</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button id="menu-btn" class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
         </div>
+
     </header>
 
-    <section id="about">
-        <h3>About Me</h3>
-        <p class="center">
-            I am a B.Tech Computer Science Engineering student with a keen interest in DevOps and cloud computing.
-            I enjoy automating the journey of code from a developer's laptop to a live server.
-        </p>
-    </section>
 
-    <section id="skills">
-        <h3>DevOps Skills</h3>
-        <div class="grid">
-            <div class="card"><div class="icon">🐧</div><h4>Linux</h4><p>Server commands and administration.</p></div>
-            <div class="card"><div class="icon">🌿</div><h4>Git</h4><p>Version control and collaboration.</p></div>
-            <div class="card"><div class="icon">🐳</div><h4>Docker</h4><p>Packaging apps into containers.</p></div>
-            <div class="card"><div class="icon">⚙️</div><h4>Jenkins</h4><p>Automating build and deployment.</p></div>
-            <div class="card"><div class="icon">☁️</div><h4>AWS</h4><p>Running applications on EC2.</p></div>
-            <div class="card"><div class="icon">☸️</div><h4>Kubernetes</h4><p>Managing containers at scale.</p></div>
-            <div class="card"><div class="icon">⚙️</div><h4>Terraform</h4><p>Automating build and deployment.</p></div>
-            <div class="card"><div class="icon">☁️</div><h4>Ansible</h4><p>Running applications on EC2.</p></div>
-            <div class="card"><div class="icon">☸️</div><h4>Bash</h4><p>Managing containers at scale.</p></div>
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <p class="small-title">
+                    <i class="fa-solid fa-terminal"></i>
+                    Hello, I'm
+                </p>
+
+                <h1>
+                    Shiva Sai <span>Ade</span>
+                </h1>
+
+                <h2>
+                    DevOps & Cloud <span id="typing"></span>
+                </h2>
+
+                <p class="hero-description">
+                    B.Tech Computer Science student passionate about
+                    DevOps, Cloud Computing, automation and modern
+                    deployment practices.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#project" class="btn primary-btn">
+                        <i class="fa-solid fa-rocket"></i>
+                        View Project
+                    </a>
+
+                    <a
+                        href="https://github.com/shivasaiade09"
+                        target="_blank"
+                        class="btn secondary-btn"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a
+                        href="https://github.com/shivasaiade09"
+                        target="_blank"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a
+                        href="https://www.linkedin.com/in/shiva-sai-ade-366179337"
+                        target="_blank"
+                    >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Terminal Card -->
+
+            <div class="terminal-card">
+
+                <div class="terminal-header">
+
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+
+                    <span class="terminal-title">
+                        shiva@devops:~$
+                    </span>
+
+                </div>
+
+                <div class="terminal-body">
+
+                    <p>
+                        <span class="terminal-green">$</span>
+                        whoami
+                    </p>
+
+                    <p class="terminal-output">
+                        Shiva Sai Ade
+                    </p>
+
+                    <p>
+                        <span class="terminal-green">$</span>
+                        skills
+                    </p>
+
+                    <p class="terminal-output">
+                        Linux Docker Kubernetes AWS
+                    </p>
+
+                    <p class="terminal-output">
+                        Jenkins Terraform Git
+                    </p>
+
+                    <p>
+                        <span class="terminal-green">$</span>
+                        deployment --status
+                    </p>
+
+                    <p class="success">
+                        <i class="fa-solid fa-circle-check"></i>
+                        Pipeline Running Successfully
+                    </p>
+
+                </div>
+
+            </div>
+
         </div>
+
     </section>
 
-    <section id="project">
-        <h3>My DevOps Project</h3>
-        <div class="card center">
-            <h4>Automated CI/CD Pipeline using Jenkins, Docker and AWS</h4>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <p>01. ABOUT ME</p>
+
+                <h2>
+                    Building with <span>Cloud & DevOps</span>
+                </h2>
+
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-card">
+
+                    <div class="about-icon">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+
+                    <h3>Who I Am</h3>
+
+                    <p>
+                        I am a Computer Science Engineering student
+                        interested in DevOps and Cloud Engineering.
+                        I enjoy learning how applications are built,
+                        containerized, automated and deployed.
+                    </p>
+
+                </div>
+
+
+                <div class="about-card">
+
+                    <div class="about-icon">
+                        <i class="fa-solid fa-cloud"></i>
+                    </div>
+
+                    <h3>What I Do</h3>
+
+                    <p>
+                        I practice CI/CD automation, Docker
+                        containerization, Linux administration,
+                        AWS cloud services and infrastructure
+                        automation.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+
+    <section id="skills" class="section skills-section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <p>02. TECHNICAL SKILLS</p>
+
+                <h2>
+                    My <span>DevOps Toolkit</span>
+                </h2>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+
+                <!-- Linux -->
+
+                <div class="skill-card">
+
+                    <i class="fa-brands fa-linux"></i>
+
+                    <h3>Linux</h3>
+
+                    <p>
+                        Ubuntu, Bash, SSH
+                    </p>
+
+                </div>
+
+
+                <!-- Git -->
+
+                <div class="skill-card">
+
+                    <i class="fa-brands fa-git-alt"></i>
+
+                    <h3>Git</h3>
+
+                    <p>
+                        Git, GitHub, Version Control
+                    </p>
+
+                </div>
+
+
+                <!-- Docker -->
+
+                <div class="skill-card">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <h3>Docker</h3>
+
+                    <p>
+                        Images, Containers, Dockerfiles
+                    </p>
+
+                </div>
+
+
+                <!-- Jenkins -->
+
+                <div class="skill-card">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <h3>Jenkins</h3>
+
+                    <p>
+                        CI/CD Pipelines, Webhooks
+                    </p>
+
+                </div>
+
+
+                <!-- AWS -->
+
+                <div class="skill-card">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <h3>AWS</h3>
+
+                    <p>
+                        EC2, IAM, VPC, S3
+                    </p>
+
+                </div>
+
+
+                <!-- Kubernetes -->
+
+                <div class="skill-card">
+
+                    <i class="fa-solid fa-dharmachakra"></i>
+
+                    <h3>Kubernetes</h3>
+
+                    <p>
+                        Pods, Deployments, Services
+                    </p>
+
+                </div>
+
+
+                <!-- Terraform -->
+
+                <div class="skill-card">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <h3>Terraform</h3>
+
+                    <p>
+                        Infrastructure as Code
+                    </p>
+
+                </div>
+
+
+                <!-- Ansible -->
+
+                <div class="skill-card">
+
+                    <i class="fa-solid fa-server"></i>
+
+                    <h3>Ansible</h3>
+
+                    <p>
+                        Automation & Configuration
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PIPELINE ================= -->
+
+    <section class="section pipeline-section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <p>03. AUTOMATION</p>
+
+                <h2>
+                    My <span>CI/CD Pipeline</span>
+                </h2>
+
+            </div>
+
+
+            <div class="pipeline">
+
+                <div class="pipeline-item">
+
+                    <i class="fa-brands fa-github"></i>
+
+                    <h3>GitHub</h3>
+
+                    <p>Source Code</p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <div class="pipeline-item">
+
+                    <i class="fa-solid fa-gears"></i>
+
+                    <h3>Jenkins</h3>
+
+                    <p>Automation</p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <div class="pipeline-item">
+
+                    <i class="fa-brands fa-docker"></i>
+
+                    <h3>Docker</h3>
+
+                    <p>Containerization</p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <div class="pipeline-item">
+
+                    <i class="fa-brands fa-aws"></i>
+
+                    <h3>AWS EC2</h3>
+
+                    <p>Deployment</p>
+
+                </div>
+
+
+                <div class="arrow">
+                    →
+                </div>
+
+
+                <div class="pipeline-item">
+
+                    <i class="fa-solid fa-globe"></i>
+
+                    <h3>Nginx</h3>
+
+                    <p>Web Server</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECT ================= -->
+
+    <section id="project" class="section">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <p>04. FEATURED PROJECT</p>
+
+                <h2>
+                    Automated <span>CI/CD Pipeline</span>
+                </h2>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-header">
+
+                    <div>
+
+                        <i class="fa-solid fa-rocket project-icon"></i>
+
+                        <h3>
+                            Automated CI/CD Pipeline using Jenkins,
+                            Docker & AWS
+                        </h3>
+
+                    </div>
+
+                    <span class="status">
+                        <i class="fa-solid fa-circle"></i>
+                        Live
+                    </span>
+
+                </div>
+
+
+                <p class="project-description">
+
+                    A complete CI/CD pipeline that automatically
+                    builds and deploys a containerized web
+                    application whenever new code is pushed
+                    to GitHub.
+
+                </p>
+
+
+                <div class="project-flow">
+
+                    <span>
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </span>
+
+                    <b>→</b>
+
+                    <span>
+                        <i class="fa-solid fa-gears"></i>
+                        Jenkins
+                    </span>
+
+                    <b>→</b>
+
+                    <span>
+                        <i class="fa-brands fa-docker"></i>
+                        Docker
+                    </span>
+
+                    <b>→</b>
+
+                    <span>
+                        <i class="fa-brands fa-aws"></i>
+                        AWS EC2
+                    </span>
+
+                </div>
+
+
+                <div class="tech-tags">
+
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Jenkins</span>
+                    <span>Docker</span>
+                    <span>AWS EC2</span>
+                    <span>Nginx</span>
+                    <span>Linux</span>
+
+                </div>
+
+
+                <div class="project-buttons">
+
+                    <a
+                        href="https://github.com/shivasaiade09/Automated-CI-CD-Pipeline-"
+                        target="_blank"
+                        class="btn primary-btn"
+                    >
+                        <i class="fa-brands fa-github"></i>
+                        View Repository
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact" class="section contact-section">
+
+        <div class="container contact-container">
+
+            <div class="section-title">
+
+                <p>05. CONTACT</p>
+
+                <h2>
+                    Let's <span>Connect</span>
+                </h2>
+
+            </div>
+
             <p>
-                Every code change pushed to GitHub triggers Jenkins, which builds a Docker image
-                and deploys the new container on an AWS EC2 server.
+                I am currently looking for DevOps and Cloud
+                Engineering opportunities where I can learn,
+                contribute and grow.
             </p>
+
+
+            <div class="contact-links">
+
+                <a
+                    href="https://github.com/shivasaiade09"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                </a>
+
+
+                <a
+                    href="https://www.linkedin.com/in/shiva-sai-ade-366179337"
+                    target="_blank"
+                >
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+            </div>
+
         </div>
+
     </section>
 
-    <section id="pipeline">
-        <h3>How the Pipeline Works</h3>
-        <div class="grid">
-            <div class="card step"><div class="icon">💻</div><h4>1. Push</h4><p>Code is pushed to GitHub.</p></div>
-            <div class="card step"><div class="icon">🔔</div><h4>2. Trigger</h4><p>A webhook notifies Jenkins.</p></div>
-            <div class="card step"><div class="icon">📦</div><h4>3. Build</h4><p>Docker creates a new image.</p></div>
-            <div class="card step"><div class="icon">🚀</div><h4>4. Deploy</h4><p>The container runs on EC2.</p></div>
-        </div>
-    </section>
+
+    <!-- ================= FOOTER ================= -->
 
     <footer>
-        &copy; 2026 Shiva Sai Ade | Built with HTML, deployed with Jenkins and Docker
+
+        <p>
+            Built with
+            <i class="fa-solid fa-heart"></i>
+            using HTML, CSS & DevOps
+        </p>
+
+        <p>
+            © 2026 Shiva Sai Ade
+        </p>
+
     </footer>
 
-</body>
 
+    <!-- JavaScript -->
+
+    <script src="assets/js/script.js"></script>
+
+</body>
 </html>
+```
