@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiva Sai DevOps Project</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: "Segoe UI", Arial, sans-serif; background: #0b1120; color: #e2e8f0; line-height: 1.7; }
+        a { color: inherit; text-decoration: none; }
+
+        nav { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 16px 8%; background: #0f172a; border-bottom: 1px solid #1e293b; }
+        nav strong { color: #38bdf8; font-size: 1.2rem; }
+        nav a { margin-left: 18px; }
+        nav a:hover { color: #38bdf8; }
+
+        header { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 40px 20px; background: radial-gradient(circle at top, #1e3a8a 0%, #0b1120 65%); }
+        h1 { font-size: clamp(2.5rem, 8vw, 4.5rem); background: linear-gradient(90deg, #38bdf8, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        header h2 { font-weight: 400; }
+        header p { color: #94a3b8; margin-bottom: 28px; }
+        .btn { display: inline-block; margin: 6px; padding: 12px 28px; border-radius: 30px; border: 2px solid #38bdf8; font-weight: 600; transition: 0.3s; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(56, 189, 248, 0.3); }
+        .fill { background: #38bdf8; color: #0b1120; }
+
+        section { padding: 80px 8%; max-width: 1200px; margin: auto; }
+        section h3 { font-size: 2rem; text-align: center; margin-bottom: 40px; color: #38bdf8; }
+        .center { text-align: center; max-width: 700px; margin: auto; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+        .card { background: #111c33; border: 1px solid #1e293b; border-radius: 16px; padding: 28px; transition: 0.3s; }
+        .card:hover { transform: translateY(-8px); border-color: #38bdf8; }
+        .card .icon { font-size: 2.2rem; }
+        .card h4 { font-size: 1.2rem; margin: 8px 0; }
+        .card p { color: #94a3b8; }
+
+        .step { border-top: 4px solid #a78bfa; text-align: center; }
+
+        footer { text-align: center; padding: 30px; border-top: 1px solid #1e293b; color: #64748b; }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <strong>Shiva Sai Ade</strong>
+        <div>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#project">Project</a>
+            <a href="#pipeline">Pipeline</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>Shiva Sai Ade</h1>
+        <h2>DevOps &amp; Cloud Enthusiast</h2>
+        <p>B.Tech Computer Science Engineering Student</p>
+        <div>
+            <a class="btn fill" href="#project">View My Project</a>
+            <a class="btn" href="#skills">My Skills</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h3>About Me</h3>
+        <p class="center">
+            I am a B.Tech Computer Science Engineering student with a keen interest in DevOps and cloud computing.
+            I enjoy automating the journey of code from a developer's laptop to a live server.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h3>DevOps Skills</h3>
+        <div class="grid">
+            <div class="card"><div class="icon">🐧</div><h4>Linux</h4><p>Server commands and administration.</p></div>
+            <div class="card"><div class="icon">🌿</div><h4>Git</h4><p>Version control and collaboration.</p></div>
+            <div class="card"><div class="icon">🐳</div><h4>Docker</h4><p>Packaging apps into containers.</p></div>
+            <div class="card"><div class="icon">⚙️</div><h4>Jenkins</h4><p>Automating build and deployment.</p></div>
+            <div class="card"><div class="icon">☁️</div><h4>AWS</h4><p>Running applications on EC2.</p></div>
+            <div class="card"><div class="icon">☸️</div><h4>Kubernetes</h4><p>Managing containers at scale.</p></div>
+        </div>
+    </section>
+
+    <section id="project">
+        <h3>My DevOps Project</h3>
+        <div class="card center">
+            <h4>Automated CI/CD Pipeline using Jenkins, Docker and AWS</h4>
+            <p>
+                Every code change pushed to GitHub triggers Jenkins, which builds a Docker image
+                and deploys the new container on an AWS EC2 server.
+            </p>
+        </div>
+    </section>
+
+    <section id="pipeline">
+        <h3>How the Pipeline Works</h3>
+        <div class="grid">
+            <div class="card step"><div class="icon">💻</div><h4>1. Push</h4><p>Code is pushed to GitHub.</p></div>
+            <div class="card step"><div class="icon">🔔</div><h4>2. Trigger</h4><p>A webhook notifies Jenkins.</p></div>
+            <div class="card step"><div class="icon">📦</div><h4>3. Build</h4><p>Docker creates a new image.</p></div>
+            <div class="card step"><div class="icon">🚀</div><h4>4. Deploy</h4><p>The container runs on EC2.</p></div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Shiva Sai Ade | Built with HTML, deployed with Jenkins and Docker
+    </footer>
+
+</body>
+
+</html>
